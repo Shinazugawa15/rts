@@ -1,0 +1,1577 @@
+{
+  "units": {
+    "villager_male_t1": {
+      "file": "villager_male_t1.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "villager_female_t1": {
+      "file": "villager_female_t1.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "swordsman_player_t1": {
+      "file": "swordsman_player_t1.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "swordsman_enemy_t1": {
+      "file": "swordsman_enemy_t1.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "archer_player_t1": {
+      "file": "archer_player_t1.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "archer_enemy_t1": {
+      "file": "archer_enemy_t1.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "spearman_player_t1": {
+      "file": "spearman_player_t1.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "spearman_enemy_t1": {
+      "file": "spearman_enemy_t1.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "knight_player_t1": {
+      "file": "knight_player_t1.png",
+      "frame_w": 64,
+      "frame_h": 64,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "knight_enemy_t1": {
+      "file": "knight_enemy_t1.png",
+      "frame_w": 64,
+      "frame_h": 64,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "villager_male_t2": {
+      "file": "villager_male_t2.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "villager_female_t2": {
+      "file": "villager_female_t2.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "swordsman_player_t2": {
+      "file": "swordsman_player_t2.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "swordsman_enemy_t2": {
+      "file": "swordsman_enemy_t2.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "archer_player_t2": {
+      "file": "archer_player_t2.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "archer_enemy_t2": {
+      "file": "archer_enemy_t2.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "spearman_player_t2": {
+      "file": "spearman_player_t2.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "spearman_enemy_t2": {
+      "file": "spearman_enemy_t2.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "knight_player_t2": {
+      "file": "knight_player_t2.png",
+      "frame_w": 64,
+      "frame_h": 64,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "knight_enemy_t2": {
+      "file": "knight_enemy_t2.png",
+      "frame_w": 64,
+      "frame_h": 64,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "villager_male_t3": {
+      "file": "villager_male_t3.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "villager_female_t3": {
+      "file": "villager_female_t3.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "swordsman_player_t3": {
+      "file": "swordsman_player_t3.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "swordsman_enemy_t3": {
+      "file": "swordsman_enemy_t3.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "archer_player_t3": {
+      "file": "archer_player_t3.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "archer_enemy_t3": {
+      "file": "archer_enemy_t3.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "spearman_player_t3": {
+      "file": "spearman_player_t3.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "spearman_enemy_t3": {
+      "file": "spearman_enemy_t3.png",
+      "frame_w": 48,
+      "frame_h": 48,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "knight_player_t3": {
+      "file": "knight_player_t3.png",
+      "frame_w": 64,
+      "frame_h": 64,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    },
+    "knight_enemy_t3": {
+      "file": "knight_enemy_t3.png",
+      "frame_w": 64,
+      "frame_h": 64,
+      "directions": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "col": 0,
+          "frames": 4
+        },
+        "walk": {
+          "col": 4,
+          "frames": 6
+        },
+        "gather": {
+          "col": 10,
+          "frames": 4
+        },
+        "build": {
+          "col": 14,
+          "frames": 4
+        },
+        "attack": {
+          "col": 18,
+          "frames": 5
+        },
+        "damage": {
+          "col": 23,
+          "frames": 3
+        },
+        "death": {
+          "col": 26,
+          "frames": 5
+        },
+        "sleep": {
+          "col": 31,
+          "frames": 4
+        }
+      }
+    }
+  },
+  "buildings": {
+    "town_hall_player_t1": "town_hall_player_t1.png",
+    "town_hall_enemy_t1": "town_hall_enemy_t1.png",
+    "town_hall_player_t2": "town_hall_player_t2.png",
+    "town_hall_enemy_t2": "town_hall_enemy_t2.png",
+    "town_hall_player_t3": "town_hall_player_t3.png",
+    "town_hall_enemy_t3": "town_hall_enemy_t3.png",
+    "house_player_t1": "house_player_t1.png",
+    "house_enemy_t1": "house_enemy_t1.png",
+    "house_player_t2": "house_player_t2.png",
+    "house_enemy_t2": "house_enemy_t2.png",
+    "house_player_t3": "house_player_t3.png",
+    "house_enemy_t3": "house_enemy_t3.png",
+    "farm_player_t1": "farm_player_t1.png",
+    "farm_enemy_t1": "farm_enemy_t1.png",
+    "farm_player_t2": "farm_player_t2.png",
+    "farm_enemy_t2": "farm_enemy_t2.png",
+    "farm_player_t3": "farm_player_t3.png",
+    "farm_enemy_t3": "farm_enemy_t3.png",
+    "lumber_camp_player_t1": "lumber_camp_player_t1.png",
+    "lumber_camp_enemy_t1": "lumber_camp_enemy_t1.png",
+    "lumber_camp_player_t2": "lumber_camp_player_t2.png",
+    "lumber_camp_enemy_t2": "lumber_camp_enemy_t2.png",
+    "lumber_camp_player_t3": "lumber_camp_player_t3.png",
+    "lumber_camp_enemy_t3": "lumber_camp_enemy_t3.png",
+    "stone_quarry_player_t1": "stone_quarry_player_t1.png",
+    "stone_quarry_enemy_t1": "stone_quarry_enemy_t1.png",
+    "stone_quarry_player_t2": "stone_quarry_player_t2.png",
+    "stone_quarry_enemy_t2": "stone_quarry_enemy_t2.png",
+    "stone_quarry_player_t3": "stone_quarry_player_t3.png",
+    "stone_quarry_enemy_t3": "stone_quarry_enemy_t3.png",
+    "iron_mine_player_t1": "iron_mine_player_t1.png",
+    "iron_mine_enemy_t1": "iron_mine_enemy_t1.png",
+    "iron_mine_player_t2": "iron_mine_player_t2.png",
+    "iron_mine_enemy_t2": "iron_mine_enemy_t2.png",
+    "iron_mine_player_t3": "iron_mine_player_t3.png",
+    "iron_mine_enemy_t3": "iron_mine_enemy_t3.png",
+    "barracks_player_t1": "barracks_player_t1.png",
+    "barracks_enemy_t1": "barracks_enemy_t1.png",
+    "barracks_player_t2": "barracks_player_t2.png",
+    "barracks_enemy_t2": "barracks_enemy_t2.png",
+    "barracks_player_t3": "barracks_player_t3.png",
+    "barracks_enemy_t3": "barracks_enemy_t3.png",
+    "watch_tower_player_t1": "watch_tower_player_t1.png",
+    "watch_tower_enemy_t1": "watch_tower_enemy_t1.png",
+    "watch_tower_player_t2": "watch_tower_player_t2.png",
+    "watch_tower_enemy_t2": "watch_tower_enemy_t2.png",
+    "watch_tower_player_t3": "watch_tower_player_t3.png",
+    "watch_tower_enemy_t3": "watch_tower_enemy_t3.png",
+    "storage_warehouse_player_t1": "storage_warehouse_player_t1.png",
+    "storage_warehouse_enemy_t1": "storage_warehouse_enemy_t1.png",
+    "storage_warehouse_player_t2": "storage_warehouse_player_t2.png",
+    "storage_warehouse_enemy_t2": "storage_warehouse_enemy_t2.png",
+    "storage_warehouse_player_t3": "storage_warehouse_player_t3.png",
+    "storage_warehouse_enemy_t3": "storage_warehouse_enemy_t3.png",
+    "blacksmith_player_t1": "blacksmith_player_t1.png",
+    "blacksmith_enemy_t1": "blacksmith_enemy_t1.png",
+    "blacksmith_player_t2": "blacksmith_player_t2.png",
+    "blacksmith_enemy_t2": "blacksmith_enemy_t2.png",
+    "blacksmith_player_t3": "blacksmith_player_t3.png",
+    "blacksmith_enemy_t3": "blacksmith_enemy_t3.png",
+    "market_player_t1": "market_player_t1.png",
+    "market_enemy_t1": "market_enemy_t1.png",
+    "market_player_t2": "market_player_t2.png",
+    "market_enemy_t2": "market_enemy_t2.png",
+    "market_player_t3": "market_player_t3.png",
+    "market_enemy_t3": "market_enemy_t3.png",
+    "stable_player_t1": "stable_player_t1.png",
+    "stable_enemy_t1": "stable_enemy_t1.png",
+    "stable_player_t2": "stable_player_t2.png",
+    "stable_enemy_t2": "stable_enemy_t2.png",
+    "stable_player_t3": "stable_player_t3.png",
+    "stable_enemy_t3": "stable_enemy_t3.png",
+    "scaffolding": "scaffolding.png"
+  },
+  "tiles": {
+    "grass": "tile_grass.png",
+    "forest": "tile_forest.png",
+    "fertile": "tile_fertile.png",
+    "stone_deposit": "tile_stone_deposit.png",
+    "iron_deposit": "tile_iron_deposit.png",
+    "gold_vein": "tile_gold_vein.png",
+    "water": "tile_water.png",
+    "dirt_road": "tile_dirt_road.png",
+    "sand": "tile_sand.png",
+    "shrine": "tile_shrine.png",
+    "ruin": "tile_ruin.png",
+    "caravan_post": "tile_caravan_post.png"
+  },
+  "ui": {
+    "icon_wood": "icon_wood.png",
+    "icon_stone": "icon_stone.png",
+    "icon_food": "icon_food.png",
+    "icon_gold": "icon_gold.png",
+    "icon_iron": "icon_iron.png",
+    "icon_pop": "icon_pop.png",
+    "icon_happy": "icon_happy.png",
+    "icon_sun": "icon_sun.png",
+    "icon_moon": "icon_moon.png",
+    "icon_rain": "icon_rain.png",
+    "icon_storm": "icon_storm.png",
+    "crest": "crest.png"
+  }
+}

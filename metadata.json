@@ -1,0 +1,6 @@
+{
+  "name": "Kingdom Wars",
+  "description": "Medieval RTS and Kingdom Management game built with Python 3 and Pygame, optimized for Android mobile and desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

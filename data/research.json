@@ -1,0 +1,82 @@
+{
+  "faster_gathering": {
+    "name": "Keen Tools",
+    "category": "Economy",
+    "description": "Improves villager resource gathering speed by +25% per level.",
+    "max_level": 3,
+    "base_cost": {"wood": 60, "stone": 30, "food": 40, "gold": 50, "iron": 15},
+    "research_time": 14.0,
+    "requires_building": "lumber_camp",
+    "effect_per_level": {"gather_mult": 0.25}
+  },
+  "stronger_soldiers": {
+    "name": "Battle Drill",
+    "category": "Military",
+    "description": "Increases military attack damage and maximum health by +15% per level.",
+    "max_level": 3,
+    "base_cost": {"wood": 30, "stone": 20, "food": 60, "gold": 75, "iron": 35},
+    "research_time": 16.0,
+    "requires_building": "barracks",
+    "effect_per_level": {"attack_mult": 0.15, "unit_hp_mult": 0.15}
+  },
+  "better_buildings": {
+    "name": "Stone Masonry",
+    "category": "Kingdom",
+    "description": "Reinforces all buildings with +25% max HP and stronger defenses.",
+    "max_level": 3,
+    "base_cost": {"wood": 50, "stone": 90, "food": 0, "gold": 60, "iron": 20},
+    "research_time": 15.0,
+    "requires_building": "stone_quarry",
+    "effect_per_level": {"building_hp_mult": 0.25}
+  },
+  "larger_storage": {
+    "name": "Grand Granaries",
+    "category": "Economy",
+    "description": "Expands kingdom storage capacity by +250 per level and villager carry +4.",
+    "max_level": 3,
+    "base_cost": {"wood": 80, "stone": 50, "food": 40, "gold": 45, "iron": 0},
+    "research_time": 12.0,
+    "requires_building": "storage_warehouse",
+    "effect_per_level": {"storage_bonus": 250, "carry_bonus": 4}
+  },
+  "faster_construction": {
+    "name": "Master Builders",
+    "category": "Kingdom",
+    "description": "Accelerates construction and building repairs by +30% per level.",
+    "max_level": 3,
+    "base_cost": {"wood": 70, "stone": 60, "food": 30, "gold": 55, "iron": 10},
+    "research_time": 13.0,
+    "requires_building": "town_hall",
+    "effect_per_level": {"build_speed_mult": 0.30}
+  },
+  "improved_economy": {
+    "name": "Guild Charters",
+    "category": "Economy",
+    "description": "Boosts tax revenue and Market exchange yield by +20% per level.",
+    "max_level": 3,
+    "base_cost": {"wood": 40, "stone": 30, "food": 50, "gold": 90, "iron": 0},
+    "research_time": 15.0,
+    "requires_building": "market",
+    "effect_per_level": {"tax_mult": 0.20, "market_mult": 0.20}
+  },
+  "better_equipment": {
+    "name": "Steel Forging",
+    "category": "Military",
+    "description": "Upgrades soldier weapons (+4 ATK) and armor (+3 DEF) with visual armor tiers.",
+    "max_level": 3,
+    "base_cost": {"wood": 25, "stone": 30, "food": 30, "gold": 85, "iron": 60},
+    "research_time": 18.0,
+    "requires_building": "blacksmith",
+    "effect_per_level": {"weapon_bonus": 4, "armor_bonus": 3, "armor_tier": 1}
+  },
+  "faster_growth": {
+    "name": "Civic Prosperity",
+    "category": "Kingdom",
+    "description": "Increases population birth rate by +25% and kingdom happiness by +6 per level.",
+    "max_level": 3,
+    "base_cost": {"wood": 45, "stone": 25, "food": 80, "gold": 65, "iron": 0},
+    "research_time": 14.0,
+    "requires_building": "house",
+    "effect_per_level": {"pop_growth_mult": 0.25, "happiness_bonus": 6}
+  }
+}

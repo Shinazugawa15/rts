@@ -1,0 +1,58 @@
+{
+  "discoverables": [
+    {
+      "id": "ancient_shrine",
+      "name": "Ancient Shrine",
+      "description": "A mossy monolith humming with old-world wisdom.",
+      "rewards": {"gold": 120, "happiness": 8}
+    },
+    {
+      "id": "abandoned_mine",
+      "name": "Abandoned Mine",
+      "description": "Collapsed shafts still rich with forgotten iron and stone.",
+      "rewards": {"iron": 90, "stone": 110}
+    },
+    {
+      "id": "merchant_cache",
+      "name": "Merchant Cache",
+      "description": "Stranded supply wagons filled with grain and coin.",
+      "rewards": {"food": 130, "gold": 95, "wood": 60}
+    },
+    {
+      "id": "elder_grove",
+      "name": "Elder Timber Grove",
+      "description": "Seasoned heartwood felled by past storms.",
+      "rewards": {"wood": 160, "food": 50}
+    }
+  ],
+  "dynamic_events": [
+    {
+      "id": "harvest_festival",
+      "name": "Bountiful Harvest",
+      "description": "Farms yield bonus grain and villagers celebrate across the square.",
+      "duration": 45.0,
+      "effects": {"food_bonus": 80, "happiness": 10}
+    },
+    {
+      "id": "wandering_caravan",
+      "name": "Wandering Merchant Caravan",
+      "description": "Foreign traders visit your gates with gold and iron.",
+      "duration": 30.0,
+      "effects": {"gold_bonus": 90, "iron_bonus": 35}
+    },
+    {
+      "id": "timber_windfall",
+      "name": "Forest Clearing",
+      "description": "Woodcutters uncover dense straight-grained oaks.",
+      "duration": 35.0,
+      "effects": {"wood_bonus": 110}
+    },
+    {
+      "id": "raider_scouts",
+      "name": "Border Skirmishers",
+      "description": "Hostile scouts probe your outer perimeter!",
+      "duration": 25.0,
+      "effects": {"spawn_skirmish": 3}
+    }
+  ]
+}
